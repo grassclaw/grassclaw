@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://repository.arizona.edu/handle/10150/680932">
+  <a href="https://github.com/grassclaw/ai-minimalism">
     <img src="./assets/thesis.svg" width="100%" alt="AI Minimalism: Necessity-First Security Design for Intelligent Systems (M.S. Thesis, 2026)"/>
   </a>
 </p>
