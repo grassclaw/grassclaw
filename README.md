@@ -1,38 +1,36 @@
-# Aaron E (`grassclaw`)
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Security as a systems problem -- Decompose the substrate. Bound the model."/>
+</p>
 
-[Portfolio](https://grassclaw.github.io) · [OSS Reviews](https://github.com/grassclaw/oss-reviews) · [Readings](https://github.com/grassclaw/readings) · [LinkedIn](https://www.linkedin.com/in/cyberaaron)
+<p align="center">
+  <a href="https://grassclaw.github.io"><img src="./assets/nav-portfolio.svg" alt="Portfolio"/></a>&nbsp;
+  <a href="https://github.com/grassclaw/oss-reviews"><img src="./assets/nav-reviews.svg" alt="OSS Reviews"/></a>&nbsp;
+  <a href="https://github.com/grassclaw/readings"><img src="./assets/nav-readings.svg" alt="Readings"/></a>&nbsp;
+  <a href="https://github.com/grassclaw?tab=stars"><img src="./assets/nav-stars.svg" alt="Star Lists"/></a>&nbsp;
+  <a href="https://repository.arizona.edu/handle/10150/680932"><img src="./assets/nav-thesis.svg" alt="M.S. Thesis"/></a>&nbsp;
+  <a href="https://www.linkedin.com/in/cyberaaron"><img src="./assets/nav-linkedin.svg" alt="LinkedIn"/></a>
+</p>
 
-**Security as a systems problem.** Give me a messy real-world substrate -- certificates,
-malware, domains, threat feeds, models -- and the job is the same: decompose it, build the
-system that makes sense of it, and reason about how it behaves under an adversary.
+<p align="center">
+  <a href="https://repository.arizona.edu/handle/10150/680932">
+    <img src="./assets/thesis.svg" width="100%" alt="AI Minimalism: Necessity-First Security Design for Intelligent Systems (M.S. Thesis, 2026)"/>
+  </a>
+</p>
 
-## Focus
+<p align="center">
+  <a href="https://github.com/grassclaw/oss-reviews"><img src="./assets/card-oss-reviews.svg" width="48.8%" alt="oss-reviews -- four-axis boundary audits"/></a>&nbsp;
+  <a href="https://github.com/grassclaw/readings"><img src="./assets/card-readings.svg" width="48.8%" alt="readings -- curated security and AI reading list"/></a>
+  <br/>
+  <a href="https://github.com/grassclaw/AI_Security_Framework_Comparison"><img src="./assets/card-frameworks.svg" width="48.8%" alt="AI Security Framework Comparison"/></a>&nbsp;
+  <a href="https://github.com/grassclaw?tab=stars"><img src="./assets/card-stars.svg" width="48.8%" alt="Curated Star Lists"/></a>
+</p>
 
-- **Agentic AI architecture** -- small models as bounded reasoners: the harness owns what
-  they see and the rules that shape answers.
-- **Threat intelligence systems** -- evidence graphs over pipelines; compound evidence over
-  static rules; unknown is benign until shown otherwise.
-- **Enterprise AI governance** -- controls as evidence APIs, not spreadsheets;
-  necessity-first design where the model explains and the rulebase decides.
+---
 
-## Currently exploring (2026-12)
+<div align="center">
 
-- **Agentic offensive frameworks** -- commit-pinned trust-boundary audits and behavioral
-  detection for [PentAGI](https://github.com/grassclaw/oss-reviews/blob/main/agentic-offense/pentagi.md)
-  and [ARTEX](https://github.com/grassclaw/oss-reviews/blob/main/agentic-offense/artex.md).
+**Speaking & Publications:** OpenSSL Conference ([2025](https://2025.openssl-conference.org/speaker/detail-132) · [2026](https://openssl-conference.org/speaker?p=VII)) · [APWG eCrime 2025](https://apwg.org/events/ecrime2025) (*Can LLMs Outsmart Phishers?*) · [ISCAP 2025](https://iscap.us/proceedings/2025/pdf/6443.pdf)
 
-## Exploration and public work
+*Open to advisory conversations on secure agentic architecture, threat intelligence, and AI governance.*
 
-| Repository | What is there |
-|---|---|
-| [oss-reviews](https://github.com/grassclaw/oss-reviews) | **Read the harness, not the README.** Dated, commit-pinned four-axis boundary audits of open-source AI and security tools |
-| [readings](https://github.com/grassclaw/readings) | The short list of books and papers behind how I build and argue (*code is law*, security principles, humans and automation, adversarial ML, governance) |
-| [AI Security Framework Comparison](https://github.com/grassclaw/AI_Security_Framework_Comparison) | Comparative evaluation across global AI security and governance frameworks |
-
-## Research and speaking
-
-- **M.S. Thesis (University of Arizona, 2026):** [*AI Minimalism: Necessity-First Security Design for Intelligent Systems*](https://repository.arizona.edu/handle/10150/680932) -- necessity-first guardrails, human-centric challenge gates, governance-as-code, and policy-drift detection.
-- **Peer-reviewed publication:** [ISCAP 2025 Proceedings](https://iscap.us/proceedings/2025/pdf/6443.pdf) -- semantic technologies for cybersecurity education competencies.
-- **Speaking:** Two-time OpenSSL Conference speaker ([2025](https://2025.openssl-conference.org/speaker/detail-132) · [2026](https://openssl-conference.org/speaker?p=VII)) and [APWG eCrime 2025](https://apwg.org/events/ecrime2025) workshop (*Can LLMs Outsmart Phishers?*).
-
-*Open to advisory conversations on secure agentic architecture, AI evaluation, and AI governance.*
+</div>
