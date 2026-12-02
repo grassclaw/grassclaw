@@ -13,6 +13,9 @@
 </p>
 
 <p>
+  <a href="https://grassclaw.github.io"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://github.com/grassclaw/oss-reviews"><img src="https://img.shields.io/badge/OSS_Reviews-B91C1C?style=flat-square&logo=github&logoColor=white" alt="OSS Reviews"/></a>
+  <a href="https://github.com/grassclaw/readings"><img src="https://img.shields.io/badge/Readings-0F766E?style=flat-square&logo=bookstack&logoColor=white" alt="Readings"/></a>
   <a href="https://www.linkedin.com/in/cyberaaron"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://repository.arizona.edu/handle/10150/680932"><img src="https://img.shields.io/badge/M.S._Thesis-AB0520?style=flat-square&logo=googlescholar&logoColor=white" alt="Thesis"/></a>
   <a href="https://openssl-conference.org/speaker?p=VII"><img src="https://img.shields.io/badge/OpenSSL_Speaker-721412?style=flat-square&logo=openssl&logoColor=white" alt="OpenSSL Speaker"/></a>
@@ -72,7 +75,23 @@ AI Minimalism is **one framework** under the [**0xSpectra**](#) umbrella — my 
 
 ## 🔬 Selected public work
 
+> **Currently exploring (2026-12):** Agentic Offensive Frameworks — code-level trust boundaries, sandbox posture, and behavioral detection for [PentAGI](https://github.com/grassclaw/oss-reviews/blob/main/agentic-offense/pentagi.md) and [ARTEX](https://github.com/grassclaw/oss-reviews/blob/main/agentic-offense/artex.md).
+
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### [oss-reviews](https://github.com/grassclaw/oss-reviews) `Security Reviews`
+*Read the harness, not the README.* Dated, commit-pinned four-axis boundary audits of open-source AI and security tools.
+
+</td>
+<td width="50%" valign="top">
+
+#### [readings](https://github.com/grassclaw/readings) `Curated Canon`
+What **grassclaw** reads and returns to: *code is law*, security principles, humans and automation, adversarial ML, and governance frameworks.
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
