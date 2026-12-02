@@ -33,4 +33,6 @@
 
 *Open to advisory conversations on secure agentic architecture, threat intelligence, and AI governance.*
 
+<sub>Built with [markframe](https://github.com/grassclaw/markframe)</sub>
+
 </div>
